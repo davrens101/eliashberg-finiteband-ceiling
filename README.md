@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eliashberg-finiteband-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24364879>
+
 # Sharp Eliashberg pairing bounds: replay supplement
 Research record: [Sharp Eliashberg pairing bounds for an energy-dependent density of states](https://supermatics.io/research/finiteband-ceiling).
 
