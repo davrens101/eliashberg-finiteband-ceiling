@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24364879>
-
 # Sharp Eliashberg pairing bounds: replay supplement
+
+Verify finite checks behind sharp Eliashberg pairing bounds with an energy-dependent density of states.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Replay instructions](#replay)
+
 Research record: [Sharp Eliashberg pairing bounds for an energy-dependent density of states](https://doi.org/10.5281/zenodo.24364879).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
@@ -28,3 +31,5 @@ AI agents contributed proofs, certificates, code, Lean sources and manuscript dr
 For citation, see the associated Zenodo records: [Sharp Eliashberg pairing bounds for an energy-dependent density of states](https://doi.org/10.5281/zenodo.24364879); [Supplement to Sharp Eliashberg pairing bounds for an energy-dependent density of states](https://doi.org/10.5281/zenodo.24364881).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
